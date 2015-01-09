@@ -1,5 +1,7 @@
 Welcome to the Hello-World wiki!
 
 # Foo
---
-## Bare
+
+***
+
+## Bar
